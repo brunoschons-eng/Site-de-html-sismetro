@@ -1,0 +1,82 @@
+/* 1. Body */
+body {
+  background-color: #F5F0E6; /* creme */
+  font-family: Georgia, serif;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* 2. Título e slogan */
+h1,
+.slogan {
+  text-align: center;
+}
+
+.slogan {
+  font-style: italic;
+  color: #666;
+  margin-top: -10px;
+  margin-bottom: 30px;
+}
+
+/* 3. Tabela */
+.cardapio {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* 4. Caption */
+caption {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* 5 e 6 e 7. Cabeçalho e células */
+th {
+  background-color: #5C1A1A; /* vinho escuro */
+  color: white;
+}
+
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+/* 8. Preço */
+.preco {
+  text-align: right;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+/* 9. Zebra */
+tbody tr:nth-child(even) {
+  background-color: #F0EBE0;
+}
+
+/* 10. Hover */
+tbody tr:hover {
+  background-color: #E8DFD0;
+}
+
+/* 11. Categoria */
+.categoria td {
+  background-color: #8B4513; /* marrom destaque */
+  color: white;
+  text-transform: uppercase;
+  text-align: center;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* 12. Rodapé */
+.rodape {
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: 30px;
+  color: #555;
+}
